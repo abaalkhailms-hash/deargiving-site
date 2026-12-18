@@ -719,7 +719,7 @@
           h3.focus({ preventScroll: true });
           const ok = await copyText(message);
           copied.textContent = ok ? STR.copied : STR.copyFailed;
-          if (CHANNEL === "instagram") openChannel(message);
+          openChannel(message);
           copyBtn.addEventListener("click", async () => {
             const ok2 = await copyText(message);
             copied.textContent = ok2 ? STR.copied : STR.copyFailed;
