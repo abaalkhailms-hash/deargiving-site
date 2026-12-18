@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://deargiving.com/ar/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/find-a-gift/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/find-a-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/find-a-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/find-a-gift/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/birthdays/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/birthdays/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/birthdays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/birthdays/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/new-beginnings/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/new-beginnings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/new-beginnings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/new-beginnings/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/thank-you/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/thank-you/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/thank-you/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/thank-you/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/new-baby/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/new-baby/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/new-baby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/new-baby/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/for-her/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/for-her/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/for-her/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/for-her/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/for-him/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/for-him/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/for-him/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/for-him/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/weddings-eid/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/weddings-eid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/weddings-eid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/weddings-eid/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/occasions/just-because/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/just-because/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/just-because/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/just-because/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/slow-morning/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/slow-morning/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/slow-morning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/slow-morning/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/slow-evening/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/slow-evening/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/slow-evening/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/slow-evening/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/cozy-night/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/cozy-night/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/cozy-night/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/cozy-night/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/your-day/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/your-day/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/your-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/your-day/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/big-day/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/big-day/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/big-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/big-day/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/gifts/first-hello/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/first-hello/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/first-hello/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/first-hello/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/our-story/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/our-story/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/our-story/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/our-story/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/the-dear-effect/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/the-dear-effect/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/the-dear-effect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/the-dear-effect/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/corporate-gifting/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/corporate-gifting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/corporate-gifting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/corporate-gifting/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/contact/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/contact/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/faq/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/faq/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/delivery-and-returns/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/delivery-and-returns/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/delivery-and-returns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/delivery-and-returns/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/privacy/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/privacy/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/terms/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/terms/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/ar/accessibility/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/find-a-gift/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/find-a-gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/find-a-gift/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/find-a-gift/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/birthdays/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/birthdays/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/birthdays/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/birthdays/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/new-beginnings/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/new-beginnings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/new-beginnings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/new-beginnings/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/thank-you/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/thank-you/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/thank-you/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/thank-you/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/new-baby/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/new-baby/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/new-baby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/new-baby/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/for-her/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/for-her/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/for-her/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/for-her/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/for-him/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/for-him/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/for-him/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/for-him/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/weddings-eid/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/weddings-eid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/weddings-eid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/weddings-eid/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/occasions/just-because/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/occasions/just-because/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/occasions/just-because/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/occasions/just-because/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/slow-morning/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/slow-morning/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/slow-morning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/slow-morning/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/slow-evening/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/slow-evening/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/slow-evening/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/slow-evening/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/cozy-night/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/cozy-night/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/cozy-night/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/cozy-night/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/your-day/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/your-day/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/your-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/your-day/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/big-day/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/big-day/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/big-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/big-day/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/gifts/first-hello/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/gifts/first-hello/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/gifts/first-hello/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/gifts/first-hello/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/our-story/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/our-story/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/our-story/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/our-story/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/the-dear-effect/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/the-dear-effect/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/the-dear-effect/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/the-dear-effect/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/corporate-gifting/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/corporate-gifting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/corporate-gifting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/corporate-gifting/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/contact/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/contact/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/faq/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/faq/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/delivery-and-returns/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/delivery-and-returns/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/delivery-and-returns/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/delivery-and-returns/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/privacy/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/privacy/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/terms/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/terms/"/>
+  </url>
+  <url>
+    <loc>https://deargiving.com/en/accessibility/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://deargiving.com/ar/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://deargiving.com/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://deargiving.com/ar/accessibility/"/>
+  </url>
+</urlset>

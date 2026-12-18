@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /ar/bag/
+Disallow: /en/bag/
+Sitemap: https://deargiving.com/sitemap.xml
